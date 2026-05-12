@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Control de Tarifas y Flujo de Carga Nacional</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f7f6;
+        }
+        header {
+            background-color: #1a237e;
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        h1 { margin: 0; font-size: 2.2em; }
+        h2 { color: #1a237e; border-bottom: 2px solid #1a237e; padding-bottom: 10px; }
+        h3 { color: #303f9f; }
+        .dashboard-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            margin-top: 20px;
+        }
+        .dashboard-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 8px;
+        }
+        .grid-visuals {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 20px;
+        }
+        .visual-card {
+            background: #fdfdfd;
+            border: 1px solid #eee;
+            padding: 15px;
+            border-radius: 6px;
+        }
+        .footer {
+            text-align: center;
+            font-size: 0.9em;
+            color: #777;
+            margin-top: 40px;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sistema de Control de Tarifas y Flujo de Carga Nacional</h1>
+    <p><strong>Estudiante:</strong> Paul Steve Tamayo Armas</p>
+    <p><strong>Asignatura:</strong> Tópicos de Base de Datos</p>
+</header>
+
+<div class="section">
+    <h2>Descripción del Proyecto</h2>
+    <p>Este sistema ha sido desarrollado para optimizar la toma de decisiones en el sector logístico nacional. Mediante la integración de datos de envíos, clientes, fechas y tarifarios, el dashboard permite monitorear en tiempo real el flujo de carga, el impacto de los gravámenes y la eficiencia operativa de la flota.</p>
+</div>
+
+<div class="section">
+    <h2>Dashboard Interactivo (Power BI)</h2>
+    <div class="dashboard-container">
+        <iframe title="Sistema de Control de Tarifas" src="https://app.powerbi.com/view?r=eyJrIjoiMTJiODUyMmQtMmI0Ny00NDA1LThhMGUtMTg5OTBlZjc4YTQ5IiwidCI6ImMxMzM0YjJmLTFhZjMtNGViNi05ZDJhLWQzYzM1MzcwY2U5NCIsImMiOjR9" frameborder="0" allowFullScreen="true"></iframe>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Análisis de Visualizaciones</h2>
+    <div class="grid-visuals">
+        <div class="visual-card">
+            <h3>1. Distribución Geográfica de Sedes</h3>
+            <p>Mapa interactivo que utiliza coordenadas de latitud y longitud para ubicar las sedes industriales. Permite identificar las zonas con mayor densidad de clientes y optimizar las rutas de recolección.</p>
+        </div>
+        <div class="visual-card">
+            <h3>2. Ingresos por Industria</h3>
+            <p>Gráfico de barras que compara el valor de los envíos a través de sectores como Tecnología, Salud y Alimentos. Facilita la detección de los nichos de mercado más rentables para la empresa.</p>
+        </div>
+        <div class="visual-card">
+            <h3>3. Tendencia de Flujo Mensual</h3>
+            <p>Gráfico de líneas que muestra la variación temporal del número de envíos. Es fundamental para predecir temporadas de alta demanda y gestionar la capacidad logística necesaria.</p>
+        </div>
+        <div class="visual-card">
+            <h3>4. Segmentación por Nivel de Cargo</h3>
+            <p>Gráfico de anillos basado en la columna condicional creada en Power Query. Clasifica la carga en 5 niveles de intensidad, permitiendo priorizar envíos de "Nivel 5" o carga crítica.</p>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Interpretación de Resultados y Conclusión</h2>
+    <p><strong>Interpretación:</strong> Los datos muestran una fuerte correlación entre las industrias tecnológicas y los envíos de nivel alto (4 y 5). Asimismo, se observa que la centralización de sedes en regiones específicas genera una oportunidad para reducir tarifas mediante rutas compartidas.</p>
+    <p><strong>Conclusión:</strong> El uso de Power BI como herramienta de Business Intelligence aplicada a Bases de Datos permite transformar registros planos en activos estratégicos. Este sistema garantiza un control riguroso de las tarifas y una visibilidad total sobre la carga nacional movilizada.</p>
+</div>
+
+<div class="footer">
+    <p>&copy; 2024 - Evaluación Práctica Power BI - Tópicos de Base de Datos</p>
+</div>
+
+</body>
+</html>
